@@ -1,6 +1,8 @@
 class Agentbridge < Formula
   desc "Local mailbox for AI sessions on one machine"
   homepage "https://github.com/foobar-beer/agent-bridge"
+  # Homebrew would take the 64 of amd64 and arm64 for the version.
+  version "0.4.2"
   license "MIT"
 
   on_macos do
